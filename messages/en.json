@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "siteTitle": "Guy Tyson — Official Website",
+    "siteDescription": "Haitian compas love singer, songwriter and producer. New single \"My Baby Man\" coming soon. Book him for shows and events."
+  },
+  "nav": {
+    "home": "Home",
+    "music": "Music",
+    "shows": "Shows",
+    "about": "Bio",
+    "press": "Press",
+    "booking": "Book Guy",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "hero": {
+    "eyebrow": "New single",
+    "title": "My Baby Man",
+    "comingSoon": "Coming soon everywhere",
+    "presave": "Pre-save",
+    "listenLatest": "Listen to \"MAP DEPLIMEN'W\"",
+    "days": "days",
+    "hours": "hours",
+    "minutes": "min",
+    "seconds": "sec",
+    "outNow": "Out now"
+  },
+  "home": {
+    "latestTitle": "Latest release",
+    "streamOn": "Stream on every platform",
+    "journeyTitle": "A life in music",
+    "journeyText": "He has been singing since he was five. More than twenty years later, compas love is still his language.",
+    "readBio": "Read the bio",
+    "bookingTitle": "Bring Guy Tyson to your stage",
+    "bookingText": "Concerts, festivals, weddings, private events — in Haiti, the Caribbean, the U.S., and wherever the diaspora lives.",
+    "bookNow": "Book Guy Tyson",
+    "watch": "Watch",
+    "loadVideo": "Load video"
+  },
+  "music": {
+    "title": "Music",
+    "subtitle": "Full discography",
+    "upcoming": "Upcoming",
+    "new": "New",
+    "listen": "Listen",
+    "credits": "Credits",
+    "releasedOn": "Released",
+    "dateTba": "Date TBA",
+    "back": "All music"
+  },
+  "about": {
+    "title": "Bio",
+    "timeline": "The journey",
+    "roles": "Singer · Songwriter · Producer · Arranger · Guitarist · Stylist · Painter"
+  },
+  "shows": {
+    "title": "Shows",
+    "upcoming": "Upcoming dates",
+    "past": "Past dates",
+    "none": "New dates soon. Want Guy Tyson in your city?",
+    "tickets": "Tickets",
+    "sold_out": "Sold out",
+    "free": "Free",
+    "cancelled": "Cancelled",
+    "on_sale": "On sale",
+    "bookNow": "Book now",
+    "citiesTitle": "Where the diaspora lives"
+  },
+  "booking": {
+    "title": "Booking",
+    "intro": "Fees are negotiable. Tell us your budget and we'll build the right package for your event.",
+    "step": "Step",
+    "stepEvent": "The event",
+    "stepBudget": "Performance & budget",
+    "stepContact": "Your details",
+    "next": "Next",
+    "prev": "Back",
+    "submit": "Send request",
+    "fields": {
+      "eventType": "Event type",
+      "eventDate": "Date",
+      "startTime": "Start time",
+      "venue": "Venue",
+      "city": "City",
+      "country": "Country",
+      "attendance": "Expected attendance",
+      "setting": "Indoor / outdoor",
+      "format": "Format",
+      "setLength": "Set length",
+      "budget": "Your budget",
+      "currency": "Currency",
+      "included": "What you'll cover",
+      "message": "Message",
+      "name": "Full name",
+      "organization": "Organization",
+      "email": "Email",
+      "phone": "Phone / WhatsApp",
+      "language": "Preferred language",
+      "referral": "How did you hear about us?",
+      "consent": "I agree my details may be used to process this request."
+    },
+    "eventTypes": {
+      "concert": "Concert / festival",
+      "club": "Club / nightlife",
+      "wedding": "Wedding",
+      "private": "Private party",
+      "corporate": "Corporate",
+      "church": "Church / gospel",
+      "other": "Other"
+    },
+    "formats": {
+      "solo_tracks": "Guy Tyson solo (with tracks)",
+      "acoustic": "Acoustic guitar & vocals",
+      "full_band": "Full band with TWA-7"
+    },
+    "includedOptions": {
+      "travel": "Flights",
+      "hotel": "Hotel",
+      "ground": "Ground transport",
+      "sound": "Sound system",
+      "backline": "Backline"
+    },
+    "attendanceRanges": {
+      "under_100": "Under 100",
+      "100_300": "100–300",
+      "300_1000": "300–1000",
+      "1000_5000": "1000–5000",
+      "5000_plus": "5000+"
+    },
+    "settings": {
+      "indoor": "Indoor",
+      "outdoor": "Outdoor"
+    },
+    "setLengths": {
+      "30": "30 minutes",
+      "45": "45 minutes",
+      "60": "1 hour",
+      "90": "90 minutes"
+    },
+    "success": {
+      "title": "Request received!",
+      "text": "Thank you. Our team will reply within 48 hours with a proposal.",
+      "whatsapp": "Message us on WhatsApp"
+    },
+    "errors": {
+      "required": "Required",
+      "email": "Invalid email",
+      "datePast": "Date must be in the future",
+      "budget": "Enter a valid budget",
+      "rateLimit": "Too many requests. Please try later.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "pay": {
+    "title": "Confirm your date",
+    "agreedFee": "Agreed fee",
+    "depositNow": "Deposit (50%) due now",
+    "balanceLater": "Balance (50%) due before or on show day",
+    "payDeposit": "Pay deposit",
+    "payBalance": "Pay balance",
+    "depositPaid": "Deposit received — your date is confirmed.",
+    "fullyPaid": "Fully paid. Thank you!",
+    "terms": "Terms",
+    "cancelled": "Payment cancelled. You can try again."
+  },
+  "press": {
+    "title": "Press & EPK",
+    "shortBio": "Short bio",
+    "copyBio": "Copy",
+    "copied": "Copied!",
+    "photos": "Official photos",
+    "downloadPhoto": "Download",
+    "download": "Download",
+    "rider": "Tech rider",
+    "contact": "Press & booking contact"
+  },
+  "newsletter": {
+    "title": "Be the first to listen",
+    "text": "New music, shows near you and exclusives.",
+    "placeholder": "Your email",
+    "cta": "Sign up",
+    "thanks": "Thanks! Talk soon."
+  },
+  "htBanner": {
+    "question": "Ou vle wè sit la an Kreyòl?",
+    "yes": "Wi, an Kreyòl",
+    "no": "Non, mèsi"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "bookingEmail": "Booking",
+    "follow": "Follow Guy Tyson",
+    "streamOn": "Listen on",
+    "music": "Music",
+    "shows": "Shows",
+    "about": "About",
+    "booking": "Booking",
+    "press": "Press"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "homeButton": "Back to home",
+    "musicButton": "Discover the music"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "description": "An error occurred. Please try again.",
+    "tryAgain": "Try again",
+    "homeButton": "Back to home"
+  }
+}

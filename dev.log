@@ -1,0 +1,41 @@
+
+> guytyson-temp@0.1.0 dev
+> next dev
+
+⚠ Port 3000 is in use by process 17895, using available port 3001 instead.
+▲ Next.js 16.5.1 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.15.133:3001
+- Environments: .env.local
+✓ Ready in 270ms
+⚠ Warning: Next.js ignored package-lock.json in /Users/orteg because it would include your home directory (/Users/orteg).
+ To use this directory, set `turbopack.root` in your Next.js config.
+
+✓ Running next.config.ts took 19ms
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead.
+
+  To migrate automatically, run:
+  npx @next/codemod@canary middleware-to-proxy .
+
+  Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+
+✓ Compiled in 4ms
+✓ Compiled in 7ms
+✓ Compiled in 2ms
+✓ Compiled in 4ms
+✓ Compiled in 12ms
+✓ Compiled in 8ms
+✓ Compiled in 3ms
+✓ Compiled in 3ms
+✓ Compiled in 35ms
+✓ Compiled in 3ms
+✓ Compiled in 10ms
+✓ Compiled in 2ms
+✓ Compiled in 14ms
+✓ Compiled in 9ms
+✓ Compiled in 5ms
+✓ Compiled in 1ms
+✓ Compiled in 8ms
+✓ Compiled in 1ms
+✓ Compiled in 12ms
+✓ Compiled in 5ms

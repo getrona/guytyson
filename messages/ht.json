@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "siteTitle": "Guy Tyson — Sit ofisyèl",
+    "siteDescription": "Chantè, konpozitè ak pwodiktè ayisyen konpa lanmou. Nouvo single « My Baby Man » ap vini. Booking pou konsè ak evènman."
+  },
+  "nav": {
+    "home": "Akèy",
+    "music": "Mizik",
+    "shows": "Konsè",
+    "about": "Biyografi",
+    "press": "Laprès",
+    "booking": "Booking",
+    "menu": "Meni",
+    "close": "Fèmen"
+  },
+  "hero": {
+    "eyebrow": "Nouvo single",
+    "title": "My Baby Man",
+    "comingSoon": "Talè konsa toupatou",
+    "presave": "Pre-anrejistre",
+    "listenLatest": "Koute « MAP DEPLIMEN'W »",
+    "days": "jou",
+    "hours": "èdtan",
+    "minutes": "min",
+    "seconds": "sèk",
+    "outNow": "Disponib kounye a"
+  },
+  "home": {
+    "latestTitle": "Dènye sòti",
+    "streamOn": "Koute l sou tout platfòm yo",
+    "journeyTitle": "Yon lavi nan mizik",
+    "journeyText": "Li ap chante depi li te gen senk an. Plis pase ventan apre, konpa lanmou se toujou langaj li.",
+    "readBio": "Li biyografi a",
+    "bookingTitle": "Guy Tyson nan evènman w",
+    "bookingText": "Konsè, festival, maryaj, fèt prive — an Ayiti, nan Karayib la, Ozetazini ak toupatou kote dyaspora a ye.",
+    "bookNow": "Rezève Guy Tyson",
+    "watch": "Gade",
+    "loadVideo": "Chaje videyo a"
+  },
+  "music": {
+    "title": "Mizik",
+    "subtitle": "Tout diskografi a",
+    "upcoming": "Ap vini",
+    "new": "Nouvo",
+    "listen": "Koute",
+    "credits": "Kredi",
+    "releasedOn": "Soti",
+    "dateTba": "Dat la poko konfime",
+    "back": "Tout mizik yo"
+  },
+  "about": {
+    "title": "Biyografi",
+    "timeline": "Wout la",
+    "roles": "Chantè · Konpozitè · Pwodiktè · Aranjè · Gitaris · Stilis · Pent"
+  },
+  "shows": {
+    "title": "Konsè",
+    "upcoming": "Pwochen dat yo",
+    "past": "Dat ki pase yo",
+    "none": "Nouvo dat ap vini. Ou vle Guy Tyson nan vil ou?",
+    "tickets": "Tikè",
+    "sold_out": "Plen",
+    "free": "Gratis",
+    "cancelled": "Anile",
+    "on_sale": "Sou lavant",
+    "bookNow": "Fè rezèvasyon",
+    "citiesTitle": "Kote dyaspora a ye"
+  },
+  "booking": {
+    "title": "Booking",
+    "intro": "Pri yo ka negosye. Di nou bidjè w epi n ap fè pi bon fòmil la pou evènman w lan.",
+    "step": "Etap",
+    "stepEvent": "Evènman an",
+    "stepBudget": "Pèfòmans ak bidjè",
+    "stepContact": "Enfòmasyon w",
+    "next": "Swivan",
+    "prev": "Retounen",
+    "submit": "Voye demann lan",
+    "fields": {
+      "eventType": "Kalite evènman",
+      "eventDate": "Dat",
+      "startTime": "Lè l ap kòmanse",
+      "venue": "Kote / sal",
+      "city": "Vil",
+      "country": "Peyi",
+      "attendance": "Konbyen moun",
+      "setting": "Anndan / deyò",
+      "format": "Fòmil",
+      "setLength": "Dire pèfòmans lan",
+      "budget": "Bidjè w",
+      "currency": "Lajan",
+      "included": "Sa w ap peye pou li",
+      "message": "Mesaj",
+      "name": "Non konplè",
+      "organization": "Òganizasyon",
+      "email": "Imèl",
+      "phone": "Telefòn / WhatsApp",
+      "language": "Lang ou pi renmen",
+      "referral": "Kijan w te konnen nou?",
+      "consent": "Mwen dakò yo itilize enfòmasyon m pou trete demann mwen an."
+    },
+    "eventTypes": {
+      "concert": "Konsè / festival",
+      "club": "Klib / sware",
+      "wedding": "Maryaj",
+      "private": "Fèt prive",
+      "corporate": "Antrepriz",
+      "church": "Legliz / gospel",
+      "other": "Lòt"
+    },
+    "formats": {
+      "solo_tracks": "Guy Tyson solo (sou bann)",
+      "acoustic": "Akoustik gita ak vwa",
+      "full_band": "Ak gwoup TWA-7"
+    },
+    "includedOptions": {
+      "travel": "Tikè avyon",
+      "hotel": "Otèl",
+      "ground": "Transpò sou plas",
+      "sound": "Sistèm son",
+      "backline": "Backline"
+    },
+    "attendanceRanges": {
+      "under_100": "Mwens pase 100",
+      "100_300": "100 a 300",
+      "300_1000": "300 a 1000",
+      "1000_5000": "1000 a 5000",
+      "5000_plus": "Plis pase 5000"
+    },
+    "settings": {
+      "indoor": "Anndan",
+      "outdoor": "Deyò"
+    },
+    "setLengths": {
+      "30": "30 minit",
+      "45": "45 minit",
+      "60": "1 è",
+      "90": "1è30"
+    },
+    "success": {
+      "title": "Nou resevwa demann lan!",
+      "text": "Mèsi. Ekip nou an ap reponn ou nan 48 è ak yon pwopozisyon.",
+      "whatsapp": "Ekri nou sou WhatsApp"
+    },
+    "errors": {
+      "required": "Ou dwe ranpli l",
+      "email": "Imèl la pa bon",
+      "datePast": "Dat la dwe nan lavni",
+      "budget": "Mete yon bidjè ki bon",
+      "rateLimit": "Twòp demann. Eseye ankò pita.",
+      "generic": "Gen yon erè. Eseye ankò."
+    }
+  },
+  "pay": {
+    "title": "Konfime dat la",
+    "agreedFee": "Kachè nou dakò a",
+    "depositNow": "Avans (50 %) pou peye kounye a",
+    "balanceLater": "Rès la (50 %) anvan oswa jou konsè a",
+    "payDeposit": "Peye avans lan",
+    "payBalance": "Peye rès la",
+    "depositPaid": "Nou resevwa avans lan — dat ou konfime.",
+    "fullyPaid": "Tout peye. Mèsi!",
+    "terms": "Kondisyon",
+    "cancelled": "Peman an anile. Ou ka eseye ankò."
+  },
+  "press": {
+    "title": "Laprès & EPK",
+    "shortBio": "Ti biyografi",
+    "copyBio": "Kopye",
+    "copied": "Kopye!",
+    "photos": "Foto ofisyèl",
+    "downloadPhoto": "Telechaje",
+    "download": "Telechaje",
+    "rider": "Fich teknik",
+    "contact": "Kontak laprès & booking"
+  },
+  "newsletter": {
+    "title": "Se ou ki pou koute l an premye",
+    "text": "Nouvo mizik, konsè toupre w ak eksklizivite.",
+    "placeholder": "Imèl ou",
+    "cta": "Enskri",
+    "thanks": "Mèsi! N a wè talè."
+  },
+  "htBanner": {
+    "question": "Ou vle wè sit la an Kreyòl?",
+    "yes": "Wi, an Kreyòl",
+    "no": "Non, mèsi"
+  },
+  "footer": {
+    "rights": "Tout dwa rezève.",
+    "bookingEmail": "Booking",
+    "follow": "Swiv Guy Tyson",
+    "streamOn": "Koute sou",
+    "music": "Mizik",
+    "shows": "Konsè",
+    "about": "Bio",
+    "booking": "Booking",
+    "press": "Laprès"
+  },
+  "notFound": {
+    "title": "Paj la pa egziste",
+    "description": "Paj ou ap chèche a pa la oswa yo deplase l.",
+    "homeButton": "Tounen lakay",
+    "musicButton": "Dekouvri mizik la"
+  },
+  "error": {
+    "title": "Gen yon erè",
+    "description": "Yon bagay pa mache byen. Tanpri eseye ankò.",
+    "tryAgain": "Eseye ankò",
+    "homeButton": "Tounen lakay"
+  }
+}

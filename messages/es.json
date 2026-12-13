@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "siteTitle": "Guy Tyson — Sitio oficial",
+    "siteDescription": "Cantante, compositor y productor haitiano de compas love. Nuevo sencillo \"My Baby Man\" muy pronto. Contrataciones para conciertos y eventos."
+  },
+  "nav": {
+    "home": "Inicio",
+    "music": "Música",
+    "shows": "Conciertos",
+    "about": "Bio",
+    "press": "Prensa",
+    "booking": "Contratar",
+    "menu": "Menú",
+    "close": "Cerrar"
+  },
+  "hero": {
+    "eyebrow": "Nuevo sencillo",
+    "title": "My Baby Man",
+    "comingSoon": "Muy pronto en todas las plataformas",
+    "presave": "Pre-guardar",
+    "listenLatest": "Escuchar \"MAP DEPLIMEN'W\"",
+    "days": "días",
+    "hours": "horas",
+    "minutes": "min",
+    "seconds": "seg",
+    "outNow": "Ya disponible"
+  },
+  "home": {
+    "latestTitle": "Último lanzamiento",
+    "streamOn": "Escúchalo en todas las plataformas",
+    "journeyTitle": "Una vida en la música",
+    "journeyText": "Canta desde los cinco años. Más de veinte años después, el compas love sigue siendo su idioma.",
+    "readBio": "Leer la biografía",
+    "bookingTitle": "Guy Tyson en tu evento",
+    "bookingText": "Conciertos, festivales, bodas, eventos privados — en Haití, el Caribe, Estados Unidos y dondequiera que esté la diáspora.",
+    "bookNow": "Contratar a Guy Tyson",
+    "watch": "Ver",
+    "loadVideo": "Cargar video"
+  },
+  "music": {
+    "title": "Música",
+    "subtitle": "Discografía completa",
+    "upcoming": "Próximamente",
+    "new": "Nuevo",
+    "listen": "Escuchar",
+    "credits": "Créditos",
+    "releasedOn": "Publicado el",
+    "dateTba": "Fecha por confirmar",
+    "back": "Toda la música"
+  },
+  "about": {
+    "title": "Biografía",
+    "timeline": "La trayectoria",
+    "roles": "Cantante · Compositor · Productor · Arreglista · Guitarrista · Estilista · Pintor"
+  },
+  "shows": {
+    "title": "Conciertos",
+    "upcoming": "Próximas fechas",
+    "past": "Fechas pasadas",
+    "none": "Nuevas fechas pronto. ¿Quieres a Guy Tyson en tu ciudad?",
+    "tickets": "Entradas",
+    "sold_out": "Agotado",
+    "free": "Gratis",
+    "cancelled": "Cancelado",
+    "on_sale": "A la venta",
+    "bookNow": "Reservar",
+    "citiesTitle": "Donde vive la diáspora"
+  },
+  "booking": {
+    "title": "Contrataciones",
+    "intro": "Los honorarios son negociables. Dinos tu presupuesto y armaremos la mejor propuesta para tu evento.",
+    "step": "Paso",
+    "stepEvent": "El evento",
+    "stepBudget": "Actuación y presupuesto",
+    "stepContact": "Tus datos",
+    "next": "Siguiente",
+    "prev": "Atrás",
+    "submit": "Enviar solicitud",
+    "fields": {
+      "eventType": "Tipo de evento",
+      "eventDate": "Fecha",
+      "startTime": "Hora de inicio",
+      "venue": "Lugar",
+      "city": "Ciudad",
+      "country": "País",
+      "attendance": "Asistencia esperada",
+      "setting": "Interior / exterior",
+      "format": "Formato",
+      "setLength": "Duración del show",
+      "budget": "Tu presupuesto",
+      "currency": "Moneda",
+      "included": "Lo que cubres",
+      "message": "Mensaje",
+      "name": "Nombre completo",
+      "organization": "Organización",
+      "email": "Correo",
+      "phone": "Teléfono / WhatsApp",
+      "language": "Idioma preferido",
+      "referral": "¿Cómo nos conociste?",
+      "consent": "Acepto que mis datos se usen para tramitar esta solicitud."
+    },
+    "eventTypes": {
+      "concert": "Concierto / festival",
+      "club": "Club / noche",
+      "wedding": "Boda",
+      "private": "Fiesta privada",
+      "corporate": "Corporativo",
+      "church": "Iglesia / góspel",
+      "other": "Otro"
+    },
+    "formats": {
+      "solo_tracks": "Guy Tyson solo (con pistas)",
+      "acoustic": "Acústico guitarra y voz",
+      "full_band": "Con la banda TWA-7"
+    },
+    "includedOptions": {
+      "travel": "Vuelos",
+      "hotel": "Hotel",
+      "ground": "Transporte local",
+      "sound": "Sonido",
+      "backline": "Backline"
+    },
+    "attendanceRanges": {
+      "under_100": "Menos de 100",
+      "100_300": "100 a 300",
+      "300_1000": "300 a 1000",
+      "1000_5000": "1000 a 5000",
+      "5000_plus": "Más de 5000"
+    },
+    "settings": {
+      "indoor": "Interior",
+      "outdoor": "Exterior"
+    },
+    "setLengths": {
+      "30": "30 minutos",
+      "45": "45 minutos",
+      "60": "1 hora",
+      "90": "1h30"
+    },
+    "success": {
+      "title": "¡Solicitud recibida!",
+      "text": "Gracias. Nuestro equipo te responderá en 48 horas con una propuesta.",
+      "whatsapp": "Escríbenos por WhatsApp"
+    },
+    "errors": {
+      "required": "Obligatorio",
+      "email": "Correo no válido",
+      "datePast": "La fecha debe ser futura",
+      "budget": "Indica un presupuesto válido",
+      "rateLimit": "Demasiadas solicitudes. Inténtalo más tarde.",
+      "generic": "Algo salió mal. Inténtalo de nuevo."
+    }
+  },
+  "pay": {
+    "title": "Confirma tu fecha",
+    "agreedFee": "Honorario acordado",
+    "depositNow": "Anticipo (50 %) a pagar ahora",
+    "balanceLater": "Saldo (50 %) antes o el día del show",
+    "payDeposit": "Pagar anticipo",
+    "payBalance": "Pagar saldo",
+    "depositPaid": "Anticipo recibido — tu fecha está confirmada.",
+    "fullyPaid": "Pago completo. ¡Gracias!",
+    "terms": "Condiciones",
+    "cancelled": "Pago cancelado. Puedes intentarlo de nuevo."
+  },
+  "press": {
+    "title": "Prensa y EPK",
+    "shortBio": "Biografía breve",
+    "copyBio": "Copiar",
+    "copied": "¡Copiado!",
+    "photos": "Fotos oficiales",
+    "downloadPhoto": "Descargar",
+    "download": "Descargar",
+    "rider": "Rider técnico",
+    "contact": "Contacto de prensa y contrataciones"
+  },
+  "newsletter": {
+    "title": "Sé el primero en escucharlo",
+    "text": "Lanzamientos, conciertos cerca de ti y exclusivas.",
+    "placeholder": "Tu correo",
+    "cta": "Suscribirme",
+    "thanks": "¡Gracias! Hasta pronto."
+  },
+  "htBanner": {
+    "question": "Ou vle wè sit la an Kreyòl?",
+    "yes": "Wi, an Kreyòl",
+    "no": "Non, mèsi"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "bookingEmail": "Contrataciones",
+    "follow": "Sigue a Guy Tyson",
+    "streamOn": "Escucha en",
+    "music": "Música",
+    "shows": "Conciertos",
+    "about": "Bio",
+    "booking": "Booking",
+    "press": "Prensa"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La página que buscas no existe o ha sido movida.",
+    "homeButton": "Volver al inicio",
+    "musicButton": "Descubrir la música"
+  },
+  "error": {
+    "title": "Algo salió mal",
+    "description": "Ocurrió un error. Por favor, inténtalo de nuevo.",
+    "tryAgain": "Intentar de nuevo",
+    "homeButton": "Volver al inicio"
+  }
+}
