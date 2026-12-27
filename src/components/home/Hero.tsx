@@ -28,14 +28,13 @@ export async function Hero() {
       <div className="absolute inset-0 motion-reduce:block">
         <div className="absolute inset-0 animate-ken-burns">
           <Image
-            src="/media/hero-my-baby-man.svg"
+            src="/media/hero-my-baby-man.jpeg"
             alt=""
             fill
             priority
             className="object-cover"
             sizes="100vw"
             quality={90}
-            unoptimized
           />
         </div>
       </div>

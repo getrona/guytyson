@@ -45,7 +45,7 @@ export function HeroVideo() {
         loop
         playsInline
         className="absolute inset-0 w-full h-full object-cover animate-ken-burns"
-        poster="/media/hero-my-baby-man.svg"
+        poster="/media/hero-my-baby-man.jpeg"
       >
         <source src="/media/hero.mp4" type="video/mp4" />
       </video>

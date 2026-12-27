@@ -65,12 +65,11 @@ export default async function AboutPage({
           <FadeUp>
             <div className="relative aspect-[4/5] max-w-lg mx-auto md:mx-0">
               <Image
-                src="/media/portrait-01.svg"
+                src="/media/portrait-01.jpeg"
                 alt={`${t("title")} — Guy Tyson`}
                 fill
                 className="object-cover duotone-gold"
                 sizes="(max-width: 768px) 100vw, 50vw"
-                unoptimized
               />
             </div>
           </FadeUp>
