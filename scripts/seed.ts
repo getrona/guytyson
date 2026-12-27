@@ -1,3 +1,6 @@
+import { config } from "dotenv";
+config({ path: ".env.local" });
+
 import { db } from "../src/db";
 import { releases, shows } from "../src/db/schema";
 import { eq } from "drizzle-orm";

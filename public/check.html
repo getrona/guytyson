@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guy Tyson Site Check</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: #0A0908;
+            color: #F2EDE4;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 48px;
+            color: #D4A24C;
+            margin-bottom: 20px;
+        }
+        .status {
+            font-size: 24px;
+            margin: 20px 0;
+        }
+        .success {
+            color: #4CAF50;
+        }
+        .error {
+            color: #E4572E;
+        }
+        .box {
+            background: #141210;
+            border: 1px solid #2A2622;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        a {
+            color: #D4A24C;
+            text-decoration: none;
+            border-bottom: 1px solid #D4A24C;
+        }
+        a:hover {
+            color: #F2EDE4;
+        }
+        code {
+            background: #2A2622;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+        button {
+            background: #D4A24C;
+            color: #0A0908;
+            border: none;
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            margin: 10px 10px 10px 0;
+        }
+        button:hover {
+            background: #F2EDE4;
+        }
+        #results {
+            margin-top: 20px;
+        }
+        .loading {
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎵 Guy Tyson Site Diagnostics</h1>
+        
+        <div class="status success">
+            ✅ This static page is loading correctly!
+        </div>
+        
+        <div class="box">
+            <h2>Quick Tests</h2>
+            <p>Click each button to test different parts of the site:</p>
+            
+            <button onclick="testEndpoint('/api/health')">Test Database Health</button>
+            <button onclick="testEndpoint('/api/debug')">Test Environment Variables</button>
+            <button onclick="testPage('/test')">Test Static Page</button>
+            <button onclick="testPage('/en')">Test Homepage</button>
+            
+            <div id="results"></div>
+        </div>
+
+        <div class="box">
+            <h2>What This Means</h2>
+            <p><strong>If you see this page:</strong></p>
+            <ul>
+                <li>✅ Vercel is working</li>
+                <li>✅ Your domain is accessible</li>
+                <li>✅ Static files are serving correctly</li>
+            </ul>
+            
+            <p><strong>The issue is likely:</strong></p>
+            <ul>
+                <li>❌ DATABASE_URL not set in Vercel</li>
+                <li>❌ Next.js pages crashing on load</li>
+                <li>❌ Middleware redirect loop</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <h2>Quick Fix Steps</h2>
+            <ol>
+                <li>Go to <a href="https://vercel.com" target="_blank">Vercel Dashboard</a></li>
+                <li>Click your project → <strong>Settings</strong> → <strong>Environment Variables</strong></li>
+                <li>Add <code>DATABASE_URL</code> with your Neon connection string</li>
+                <li>Go to <strong>Deployments</strong> → Click <strong>...</strong> → <strong>Redeploy</strong></li>
+                <li>Wait 2-3 minutes</li>
+                <li>Test the buttons above again</li>
+            </ol>
+        </div>
+
+        <div class="box">
+            <h2>Direct Test URLs</h2>
+            <ul>
+                <li><a href="/api/health" target="_blank">/api/health</a> - Database connection</li>
+                <li><a href="/api/debug" target="_blank">/api/debug</a> - Environment variables</li>
+                <li><a href="/test" target="_blank">/test</a> - Simple test page</li>
+                <li><a href="/en" target="_blank">/en</a> - Homepage</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <h2>Get Your DATABASE_URL</h2>
+            <ol>
+                <li>Go to <a href="https://neon.tech" target="_blank">neon.tech</a></li>
+                <li>Login → Select your project</li>
+                <li>Dashboard → Copy connection string</li>
+                <li>Should look like: <code>postgresql://user:pass@host.neon.tech/db?sslmode=require</code></li>
+            </ol>
+        </div>
+    </div>
+
+    <script>
+        function testEndpoint(url) {
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = `<div class="loading">Testing ${url}...</div>`;
+            
+            fetch(url)
+                .then(response => {
+                    return response.json().then(data => ({
+                        status: response.status,
+                        ok: response.ok,
+                        data: data
+                    }));
+                })
+                .then(result => {
+                    const statusClass = result.ok ? 'success' : 'error';
+                    const statusText = result.ok ? '✅ SUCCESS' : '❌ ERROR';
+                    resultsDiv.innerHTML = `
+                        <div class="box">
+                            <h3 class="${statusClass}">${statusText}: ${url}</h3>
+                            <p><strong>Status:</strong> ${result.status}</p>
+                            <pre style="background: #0A0908; padding: 15px; overflow-x: auto; border-radius: 4px;">${JSON.stringify(result.data, null, 2)}</pre>
+                        </div>
+                    `;
+                })
+                .catch(error => {
+                    resultsDiv.innerHTML = `
+                        <div class="box">
+                            <h3 class="error">❌ FAILED: ${url}</h3>
+                            <p><strong>Error:</strong> ${error.message}</p>
+                            <p>This endpoint is not responding. The Next.js app may be crashing.</p>
+                        </div>
+                    `;
+                });
+        }
+
+        function testPage(url) {
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = `<div class="loading">Testing ${url}...</div>`;
+            
+            fetch(url)
+                .then(response => {
+                    const statusClass = response.ok ? 'success' : 'error';
+                    const statusText = response.ok ? '✅ SUCCESS' : '❌ ERROR';
+                    resultsDiv.innerHTML = `
+                        <div class="box">
+                            <h3 class="${statusClass}">${statusText}: ${url}</h3>
+                            <p><strong>Status:</strong> ${response.status} ${response.statusText}</p>
+                            <p><strong>Content-Type:</strong> ${response.headers.get('content-type')}</p>
+                            ${response.ok 
+                                ? `<p><a href="${url}" target="_blank">Open page in new tab →</a></p>`
+                                : `<p>This page returned an error. Check Vercel logs for details.</p>`
+                            }
+                        </div>
+                    `;
+                })
+                .catch(error => {
+                    resultsDiv.innerHTML = `
+                        <div class="box">
+                            <h3 class="error">❌ FAILED: ${url}</h3>
+                            <p><strong>Error:</strong> ${error.message}</p>
+                        </div>
+                    `;
+                });
+        }
+    </script>
+</body>
+</html>

@@ -39,3 +39,4 @@
 ✓ Compiled in 1ms
 ✓ Compiled in 12ms
 ✓ Compiled in 5ms
+  Reload env: .env.local
