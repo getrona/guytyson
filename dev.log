@@ -41,3 +41,38 @@
 ✓ Compiled in 5ms
   Reload env: .env.local
   Reload env: .env.local
+  Reload env: .env.local
+⨯ Error: Expected a suspended thenable. This is a bug in React. Please file an issue.
+    at ignore-listed frames {
+  digest: '2338201234'
+}
+Error: Expected a suspended thenable. This is a bug in React. Please file an issue.
+    at ignore-listed frames {
+  digest: '2338201234'
+}
+⨯ uncaughtException: Error: Expected a suspended thenable. This is a bug in React. Please file an issue.
+    at ignore-listed frames {
+  digest: '2338201234'
+}
+⨯ uncaughtException:  Error: Expected a suspended thenable. This is a bug in React. Please file an issue.
+    at ignore-listed frames {
+  digest: '2338201234'
+}
+⨯ TypeError: chunk.reason.enqueueModel is not a function
+    at ignore-listed frames {
+  digest: '3555452229'
+}
+Error: Expected a suspended thenable. This is a bug in React. Please file an issue.
+    at ignore-listed frames {
+  digest: '2338201234'
+}
+⨯ uncaughtException: Error: Expected a suspended thenable. This is a bug in React. Please file an issue.
+    at ignore-listed frames {
+  digest: '2338201234'
+}
+⨯ uncaughtException:  Error: Expected a suspended thenable. This is a bug in React. Please file an issue.
+    at ignore-listed frames {
+  digest: '2338201234'
+}
+ GET /en 500 in 120s (next.js: 1859ms, proxy.ts: 116ms, generate-params: 286ms, application-code: 118s)
+[?25h
