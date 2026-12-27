@@ -8,7 +8,14 @@ import { streamingPlatforms } from "@/config/links";
 
 export async function LatestRelease() {
   const t = useTranslations("home");
-  const latestRelease = await getLatestRelease();
+  let latestRelease = null;
+  
+  try {
+    latestRelease = await getLatestRelease();
+  } catch (error) {
+    console.error("Failed to fetch latest release:", error);
+    // Will return null and component won't render
+  }
 
   if (!latestRelease) {
     return null;

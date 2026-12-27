@@ -2,8 +2,16 @@ import { getFeaturedReleases } from "@/lib/queries";
 import { FeaturedVideoClient } from "./FeaturedVideo";
 
 export async function FeaturedVideoSection() {
-  // Get featured releases and find one with a YouTube ID
-  const featuredReleases = await getFeaturedReleases();
+  let featuredReleases: Awaited<ReturnType<typeof getFeaturedReleases>> = [];
+  
+  try {
+    // Get featured releases and find one with a YouTube ID
+    featuredReleases = await getFeaturedReleases();
+  } catch (error) {
+    console.error("Failed to fetch featured releases:", error);
+    // Continue with empty array
+  }
+
   const releaseWithVideo = featuredReleases.find((r) => r.youtubeId);
 
   // Fallback to hardcoded ID if no featured video found

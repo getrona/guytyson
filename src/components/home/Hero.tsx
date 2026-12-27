@@ -10,7 +10,14 @@ import { streamingPlatforms } from "@/config/links";
 
 export async function Hero() {
   const t = useTranslations("hero");
-  const upcomingRelease = await getUpcomingRelease();
+  let upcomingRelease = null;
+  
+  try {
+    upcomingRelease = await getUpcomingRelease();
+  } catch (error) {
+    console.error("Failed to fetch upcoming release:", error);
+    // Continue without release data
+  }
 
   const releaseDate = process.env.NEXT_PUBLIC_MY_BABY_MAN_RELEASE_DATE || null;
   const presaveUrl = process.env.NEXT_PUBLIC_PRESAVE_URL || null;
