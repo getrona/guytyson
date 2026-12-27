@@ -16,7 +16,7 @@ export async function Hero() {
     upcomingRelease = await getUpcomingRelease();
   } catch (error) {
     console.error("Failed to fetch upcoming release:", error);
-    // Continue without release data
+    // Continue without release data - hero will still show
   }
 
   const releaseDate = process.env.NEXT_PUBLIC_MY_BABY_MAN_RELEASE_DATE || null;
@@ -26,6 +26,7 @@ export async function Hero() {
   const hasReleased =
     releaseDate && new Date(releaseDate) <= new Date();
 
+  // Always return the hero - don't depend on database
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background with Ken Burns effect */}
